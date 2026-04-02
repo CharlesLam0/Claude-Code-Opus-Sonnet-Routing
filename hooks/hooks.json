@@ -1,0 +1,17 @@
+{
+  "description": "Model router confirm-first hook integration",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/router/hook_bridge.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
