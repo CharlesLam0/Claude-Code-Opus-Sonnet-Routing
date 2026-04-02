@@ -1,0 +1,24 @@
+mode: haiku
+strategy: sonnet-first
+
+models:
+  default: sonnet
+  escalation: opus
+  haiku: haiku
+
+policy:
+  quality_first: true
+  uncertainty_threshold: 0.55
+
+provider:
+  binary: claude
+  timeout_seconds: 180
+  extra_args: []
+
+hook:
+  enabled: true
+  min_prompt_chars: 12
+  recommend_on_every_prompt: true
+  prefer_sonnet_for_uncertain: true
+  force_opus_for_planning: true
+  mode_override: ""

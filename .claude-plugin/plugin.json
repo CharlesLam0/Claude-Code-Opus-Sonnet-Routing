@@ -1,0 +1,18 @@
+{
+  "name": "model-router-confirm-first",
+  "version": "0.1.0",
+  "description": "Suggest Sonnet 4.6 or Opus on each user prompt and require explicit confirmation before model switching.",
+  "author": {
+    "name": "Charles Lam"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "routing",
+    "model-selection",
+    "hooks",
+    "sonnet",
+    "opus"
+  ],
+  "hooks": "./hooks/hooks.json"
+}
